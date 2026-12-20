@@ -1,0 +1,97 @@
+Date,Quarter,Year,Q,Total,Measure,Share,YoY
+2014-07-01,2014 Q3,2014,3,679382,Battery electric only,0.29,
+2014-10-01,2014 Q4,2014,4,524702,Battery electric only,0.42,
+2015-01-01,2015 Q1,2015,1,740475,Battery electric only,0.36,
+2015-04-01,2015 Q2,2015,2,647672,Battery electric only,0.32,
+2015-07-01,2015 Q3,2015,3,727722,Battery electric only,0.32,0.03
+2015-10-01,2015 Q4,2015,4,545151,Battery electric only,0.55,0.13
+2016-01-01,2016 Q1,2016,1,780586,Battery electric only,0.41,0.05
+2016-04-01,2016 Q2,2016,2,655811,Battery electric only,0.33,0.01
+2016-07-01,2016 Q3,2016,3,738648,Battery electric only,0.39,0.07
+2016-10-01,2016 Q4,2016,4,548729,Battery electric only,0.4,-0.15
+2017-01-01,2017 Q1,2017,1,826598,Battery electric only,0.57,0.16
+2017-04-01,2017 Q2,2017,2,586361,Battery electric only,0.53,0.2
+2017-07-01,2017 Q3,2017,3,671073,Battery electric only,0.52,0.13
+2017-10-01,2017 Q4,2017,4,480298,Battery electric only,0.53,0.13
+2018-01-01,2018 Q1,2018,1,724730,Battery electric only,0.57,0.0
+2018-04-01,2018 Q2,2018,2,600510,Battery electric only,0.59,0.06
+2018-07-01,2018 Q3,2018,3,604435,Battery electric only,0.64,0.12
+2018-10-01,2018 Q4,2018,4,464367,Battery electric only,0.91,0.38
+2019-01-01,2019 Q1,2019,1,710622,Battery electric only,0.85,0.28
+2019-04-01,2019 Q2,2019,2,576147,Battery electric only,1.1,0.51
+2019-07-01,2019 Q3,2019,3,601398,Battery electric only,2.14,1.5
+2019-10-01,2019 Q4,2019,4,458409,Battery electric only,2.78,1.87
+2020-01-01,2020 Q1,2020,1,491599,Battery electric only,3.72,2.87
+2020-04-01,2020 Q2,2020,2,171549,Battery electric only,7.42,6.32
+2020-07-01,2020 Q3,2020,3,599358,Battery electric only,5.94,3.8
+2020-10-01,2020 Q4,2020,4,393897,Battery electric only,10.48,7.7
+2021-01-01,2021 Q1,2021,1,433839,Battery electric only,7.31,3.59
+2021-04-01,2021 Q2,2021,2,489121,Battery electric only,8.6,1.18
+2021-07-01,2021 Q3,2021,3,413956,Battery electric only,12.35,6.41
+2021-10-01,2021 Q4,2021,4,340329,Battery electric only,19.25,8.77
+2022-01-01,2022 Q1,2022,1,427083,Battery electric only,15.02,7.71
+2022-04-01,2022 Q2,2022,2,392887,Battery electric only,12.97,4.37
+2022-07-01,2022 Q3,2022,3,417432,Battery electric only,14.45,2.1
+2022-10-01,2022 Q4,2022,4,414726,Battery electric only,22.05,2.8
+2023-01-01,2023 Q1,2023,1,503014,Battery electric only,15.13,0.11
+2023-04-01,2023 Q2,2023,2,464419,Battery electric only,16.51,3.54
+2023-07-01,2023 Q3,2023,3,514864,Battery electric only,16.62,2.17
+2023-10-01,2023 Q4,2023,4,463535,Battery electric only,16.36,-5.69
+2024-01-01,2024 Q1,2024,1,558825,Battery electric only,15.1,-0.03
+2024-04-01,2024 Q2,2024,2,472377,Battery electric only,17.54,1.03
+2024-07-01,2024 Q3,2024,3,519306,Battery electric only,19.79,3.17
+2024-10-01,2024 Q4,2024,4,449598,Battery electric only,24.89,8.53
+2025-01-01,2025 Q1,2025,1,592857,Battery electric only,20.29,5.19
+2025-04-01,2025 Q2,2025,2,472763,Battery electric only,22.16,4.62
+2025-07-01,2025 Q3,2025,3,548676,Battery electric only,22.65,2.86
+2025-10-01,2025 Q4,2025,4,457098,Battery electric only,27.11,2.22
+2026-01-01,2026 Q1,2026,1,631451,Battery electric only,21.81,1.52
+2026-04-01,2026 Q2,2026,2,538867,Battery electric only,27.31,5.15
+2014-07-01,2014 Q3,2014,3,679382,Battery electric + plug-in hybrid,0.7,
+2014-10-01,2014 Q4,2014,4,524702,Battery electric + plug-in hybrid,1.11,
+2015-01-01,2015 Q1,2015,1,740475,Battery electric + plug-in hybrid,1.18,
+2015-04-01,2015 Q2,2015,2,647672,Battery electric + plug-in hybrid,0.96,
+2015-07-01,2015 Q3,2015,3,727722,Battery electric + plug-in hybrid,0.91,0.21
+2015-10-01,2015 Q4,2015,4,545151,Battery electric + plug-in hybrid,1.4,0.29
+2016-01-01,2016 Q1,2016,1,780586,Battery electric + plug-in hybrid,1.47,0.29
+2016-04-01,2016 Q2,2016,2,655811,Battery electric + plug-in hybrid,1.35,0.39
+2016-07-01,2016 Q3,2016,3,738648,Battery electric + plug-in hybrid,1.39,0.48
+2016-10-01,2016 Q4,2016,4,548729,Battery electric + plug-in hybrid,1.52,0.12
+2017-01-01,2017 Q1,2017,1,826598,Battery electric + plug-in hybrid,1.54,0.07
+2017-04-01,2017 Q2,2017,2,586361,Battery electric + plug-in hybrid,1.8,0.45
+2017-07-01,2017 Q3,2017,3,671073,Battery electric + plug-in hybrid,2.01,0.62
+2017-10-01,2017 Q4,2017,4,480298,Battery electric + plug-in hybrid,2.58,1.06
+2018-01-01,2018 Q1,2018,1,724730,Battery electric + plug-in hybrid,1.98,0.44
+2018-04-01,2018 Q2,2018,2,600510,Battery electric + plug-in hybrid,2.52,0.72
+2018-07-01,2018 Q3,2018,3,604435,Battery electric + plug-in hybrid,2.56,0.55
+2018-10-01,2018 Q4,2018,4,464367,Battery electric + plug-in hybrid,3.25,0.67
+2019-01-01,2019 Q1,2019,1,710622,Battery electric + plug-in hybrid,2.07,0.09
+2019-04-01,2019 Q2,2019,2,576147,Battery electric + plug-in hybrid,2.25,-0.27
+2019-07-01,2019 Q3,2019,3,601398,Battery electric + plug-in hybrid,3.46,0.9
+2019-10-01,2019 Q4,2019,4,458409,Battery electric + plug-in hybrid,5.41,2.16
+2020-01-01,2020 Q1,2020,1,491599,Battery electric + plug-in hybrid,6.52,4.45
+2020-04-01,2020 Q2,2020,2,171549,Battery electric + plug-in hybrid,10.85,8.6
+2020-07-01,2020 Q3,2020,3,599358,Battery electric + plug-in hybrid,9.77,6.31
+2020-10-01,2020 Q4,2020,4,393897,Battery electric + plug-in hybrid,16.71,11.3
+2021-01-01,2021 Q1,2021,1,433839,Battery electric + plug-in hybrid,13.39,6.87
+2021-04-01,2021 Q2,2021,2,489121,Battery electric + plug-in hybrid,15.06,4.21
+2021-07-01,2021 Q3,2021,3,413956,Battery electric + plug-in hybrid,19.3,9.53
+2021-10-01,2021 Q4,2021,4,340329,Battery electric + plug-in hybrid,27.32,10.61
+2022-01-01,2022 Q1,2022,1,427083,Battery electric + plug-in hybrid,21.99,8.6
+2022-04-01,2022 Q2,2022,2,392887,Battery electric + plug-in hybrid,18.43,3.37
+2022-07-01,2022 Q3,2022,3,417432,Battery electric + plug-in hybrid,19.87,0.57
+2022-10-01,2022 Q4,2022,4,414726,Battery electric + plug-in hybrid,28.58,1.26
+2023-01-01,2023 Q1,2023,1,503014,Battery electric + plug-in hybrid,21.41,-0.58
+2023-04-01,2023 Q2,2023,2,464419,Battery electric + plug-in hybrid,23.05,4.62
+2023-07-01,2023 Q3,2023,3,514864,Battery electric + plug-in hybrid,23.77,3.9
+2023-10-01,2023 Q4,2023,4,463535,Battery electric + plug-in hybrid,25.48,-3.1
+2024-01-01,2024 Q1,2024,1,558825,Battery electric + plug-in hybrid,22.74,1.33
+2024-04-01,2024 Q2,2024,2,472377,Battery electric + plug-in hybrid,25.82,2.77
+2024-07-01,2024 Q3,2024,3,519306,Battery electric + plug-in hybrid,28.27,4.5
+2024-10-01,2024 Q4,2024,4,449598,Battery electric + plug-in hybrid,34.3,8.82
+2025-01-01,2025 Q1,2025,1,592857,Battery electric + plug-in hybrid,29.44,6.7
+2025-04-01,2025 Q2,2025,2,472763,Battery electric + plug-in hybrid,33.48,7.66
+2025-07-01,2025 Q3,2025,3,548676,Battery electric + plug-in hybrid,34.71,6.44
+2025-10-01,2025 Q4,2025,4,457098,Battery electric + plug-in hybrid,38.62,4.32
+2026-01-01,2026 Q1,2026,1,631451,Battery electric + plug-in hybrid,34.31,4.87
+2026-04-01,2026 Q2,2026,2,538867,Battery electric + plug-in hybrid,39.98,6.5
